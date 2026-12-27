@@ -12,15 +12,10 @@ Email: mail@tseng-school.com
 linkedin: [曾靖諺](https://tw.linkedin.com/in/靖諺-曾-bb34b52b9)  
 
 ## Project 
-### [**Gobang Game**](https://github.com/chingyen06/Gobang-Program): 
-這是一款人機對戰模式的的五子棋遊戲，以 Unity 製作。  
+### [**LEAD**](https://github.com/LEAD-Project): 
+開發中的專題。  
 
-**技術:** `C#`, `Unity`  
-
-### [**Alt tab**](https://github.com/chingyen06/Readmd-alt-tab): 
-在 txt 檔案中每行結尾增加兩個空格，以節省編寫 markdown 檔案的時間（markdown 檔案換行符號之間需要兩個空格）。  
-
-**技術:** `Python`  
+**技術:** `Python`, `Docker`, `TDD (Test-Driven Development)`, `Fault Localization`, `Search-Based Software Engineering`, `AI4SE`
 
 ### [**影像辨識**](https://github.com/chingyen06/Multimedia-Applications/):
 包含多項專案內容:  
@@ -38,10 +33,15 @@ linkedin: [曾靖諺](https://tw.linkedin.com/in/靖諺-曾-bb34b52b9)
 
 **技術:** `C++`, `OOP (Object-Oriented Programming)`, `PTSD (Practical Tools for Simple Design)`    
 
-### [**LEAD**](https://github.com/LEAD-Project): 
-開發中的專題。  
+### [**Gobang Game**](https://github.com/chingyen06/Gobang-Program): 
+這是一款人機對戰模式的的五子棋遊戲，以 Unity 製作。  
 
-**技術:** `Python`, `Docker`, `TDD (Test-Driven Development)`, `Fault Localization`, `Search-Based Software Engineering`, `AI4SE`
+**技術:** `C#`, `Unity`  
+
+### [**Alt tab**](https://github.com/chingyen06/Readmd-alt-tab): 
+在 txt 檔案中每行結尾增加兩個空格，以節省編寫 markdown 檔案的時間（markdown 檔案換行符號之間需要兩個空格）。  
+
+**技術:** `Python`  
 
 ## Paper
 N/A
