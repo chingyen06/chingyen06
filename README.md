@@ -28,6 +28,20 @@ linkedin: [曾靖諺](https://tw.linkedin.com/in/靖諺-曾-bb34b52b9)
 
 **技術:** `Python`, `OpenCV`, `MediaPipe`, `PyTorch`, `ResNet-18`, `YOLO26m`, `YOLOv4-tiny`, `TensorRT`, `ONNX`, `Jetbot`, `Jetson Nano`
 
+### [**InfoSec ChatRoom**](https://github.com/chingyen06/InfoSec-ChatRoom-System): 
+資安專案。端對端加密聊天室，伺服器只接受加密後的訊息，無法讀取內容。  
+1. 以 X25519 交換金鑰、Ed25519 簽章驗證身分，並以 AES-256-GCM 加密訊息  
+2. 支援裝置驗證與撤銷、金鑰指紋核對，以及金鑰備份與復原  
+
+**技術:** `Python`, `FastAPI`, `WebSocket`, `PostgreSQL`, `SQLAlchemy`, `JWT`, `Argon2`, `X25519`, `Ed25519`, `AES-256-GCM`, `Tkinter`, `Docker`, `pytest`
+
+### [**Forge 數位遊戲商城**](https://github.com/chingyen06/Database-System): 
+資料庫專案。參考 Steam 製作的遊戲發行與購物平台。  
+1. 玩家可搜尋遊戲、以錢包結帳、管理遊戲庫、撰寫評論與加好友  
+2. 提供賣家與管理員功能，包含銷售榜單、客服回報處理與操作紀錄查詢  
+
+**技術:** `Vue 3`, `Pinia`, `Vue Router`, `Vite`, `PHP`, `Laravel`, `PostgreSQL`, `Docker`, `Nginx`
+
 ### [**超級炸彈人**](https://github.com/chingyen06/Object-Oriented-Programming-Implementation): 
 基於 [PTSD (Practical Tools for Simple Design)](https://github.com/ntut-open-source-club/practical-tools-for-simple-design) 以及物件導向程式設計 (Object-Oriented Programming, OOP) 開發的遊戲專案。  
 
